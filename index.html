@@ -1288,7 +1288,7 @@ const LAB_DATA = {
         desc: '대용량 카탈로그·보고서 PDF를 썸네일로 보면서 범위·특정 페이지·고정 페이지 단위로 분할하고, 여러 PDF를 드래그 순서대로 병합하는 GUI 도구입니다.',
         stack: 'PySide6 (또는 PyQt5), pypdf, PyMuPDF(fitz)',
         sample: 'posmac_catalog.pdf',
-        downloads: [{ label: 'PosMAC1.5 카탈로그.pdf', file: 'posmac_catalog.pdf', primary: true }],
+        downloads: [{ label: 'posmac_catalog.pdf', file: 'posmac_catalog.pdf', primary: true }],
         update2026: 'deprecated된 PyPDF2 대신 최신 pypdf를 지정하고, 대용량 PDF 처리 시 UI 프리징을 막기 위해 QThread 워커와 나머지 페이지 자동 보존 로직을 명시했습니다.',
         prompts: [
           {
@@ -1347,7 +1347,7 @@ PDF를 올리면 페이지 썸네일이 쭉 보이고, 범위(1-5)나 특정 페
         desc: '여러 장의 제품·현장 사진을 한 번에 불러와 RGB 컬러 보정, 흑백 변환, 가로/세로 비율 자동 잠금 리사이즈를 적용하고 원하는 포맷으로 일괄 저장합니다.',
         stack: 'PySide6, Pillow(PIL), NumPy',
         sample: 'anabada_boots.png 등 샘플 이미지 6종',
-        downloads: [{ label: '아나바다 이미지 6종 (.zip)', file: 'anabada_images_6.zip', primary: true }, { label: '부츠.png', file: 'anabada_boots.png' }, { label: '세탁기.png', file: 'anabada_washer.png' }, { label: '인형.png', file: 'anabada_doll.png' }, { label: '자켓.png', file: 'anabada_jacket.png' }, { label: '화분.png', file: 'anabada_plant.png' }, { label: '휴대폰.png', file: 'anabada_phone.png' }],
+        downloads: [{ label: 'anabada_boots.png', file: 'anabada_boots.png' }, { label: 'anabada_washer.png', file: 'anabada_washer.png' }, { label: 'anabada_doll.png', file: 'anabada_doll.png' }, { label: 'anabada_jacket.png', file: 'anabada_jacket.png' }, { label: 'anabada_plant.png', file: 'anabada_plant.png' }, { label: 'anabada_phone.png', file: 'anabada_phone.png' }],
         update2026: 'Pillow Image.Resampling.LANCZOS 최신 상수(구형 Image.ANTIALIAS 제거 대응)와 EXIF 회전 자동 보정(ImageOps.exif_transpose)을 명시해 스마트폰 사진이 돌아가는 문제를 방지합니다.',
         prompts: [
           {
@@ -1519,7 +1519,7 @@ Flask랑 내 환경변수 OPENAI_API_KEY를 쓸 거고 가상환경은 안 써. 
         desc: '사내·커뮤니티 구성원이 물품 사진을 등록·수정·삭제하고, 무료 나눔 필터·키워드 검색·거래 완료 상태 전환·댓글 문의까지 지원하는 풀스택 웹 앱입니다.',
         stack: 'Flask, SQLite + Flask-SQLAlchemy, Flask-Login, Tailwind CSS / Bootstrap 5',
         sample: '아나바다 샘플 이미지 6종',
-        downloads: [{ label: '아나바다 이미지 6종 (.zip)', file: 'anabada_images_6.zip', primary: true }, { label: '부츠.png', file: 'anabada_boots.png' }, { label: '세탁기.png', file: 'anabada_washer.png' }, { label: '인형.png', file: 'anabada_doll.png' }, { label: '자켓.png', file: 'anabada_jacket.png' }, { label: '화분.png', file: 'anabada_plant.png' }, { label: '휴대폰.png', file: 'anabada_phone.png' }],
+        downloads: [{ label: 'anabada_boots.png', file: 'anabada_boots.png' }, { label: 'anabada_washer.png', file: 'anabada_washer.png' }, { label: 'anabada_doll.png', file: 'anabada_doll.png' }, { label: 'anabada_jacket.png', file: 'anabada_jacket.png' }, { label: 'anabada_plant.png', file: 'anabada_plant.png' }, { label: 'anabada_phone.png', file: 'anabada_phone.png' }],
         update2026: '비밀번호 평문 저장을 금지하고 werkzeug.security 해시, UUID 기반 안전한 이미지 파일명 저장, 작성자 본인 권한 검증(IDOR 방지) 등 실무 보안 기본기를 프롬프트에 내장했습니다.',
         prompts: [
           {
@@ -1640,7 +1640,7 @@ Flask + SQLite로 만들고 가상환경은 안 쓸 거야. 코드 작성 전에
         desc: '2026년 1월 출시된 Ultralytics 최신 YOLO26 Nano(yolo26n.pt) 모델로 업로드 이미지 객체 감지와 실시간 웹캠 스트리밍을 단일 페이지에서 구현합니다.',
         stack: 'Flask, ultralytics (yolo26n.pt — YOLO11n 호환), opencv-python, Tailwind CSS',
         sample: '아나바다 샘플 이미지 6종 및 PC 내장 웹캠',
-        downloads: [{ label: '아나바다 이미지 6종 (.zip)', file: 'anabada_images_6.zip', primary: true }, { label: '부츠.png', file: 'anabada_boots.png' }, { label: '자켓.png', file: 'anabada_jacket.png' }, { label: '화분.png', file: 'anabada_plant.png' }],
+        downloads: [{ label: 'anabada_boots.png', file: 'anabada_boots.png' }, { label: 'anabada_jacket.png', file: 'anabada_jacket.png' }, { label: 'anabada_plant.png', file: 'anabada_plant.png' }],
         update2026: '2026년 최신 Ultralytics YOLO26n(NMS-free End-to-End, DFL 제거)은 GPU 없는 노트북 CPU 환경에서 기존 YOLO11n 대비 최대 43% 더 빠른 추론 속도(38.9ms vs 56.1ms)와 높은 mAP(40.9 vs 39.5)를 제공합니다.',
         prompts: [
           {
